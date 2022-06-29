@@ -1,0 +1,6 @@
+<launch>
+
+    <node pkg="godotbot_control" exec="cmd_vel_republisher.py" name="cmd_vel_republisher_node">
+    </node>
+
+</launch>
