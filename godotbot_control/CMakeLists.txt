@@ -26,6 +26,7 @@ install(
 
 install(PROGRAMS
   scripts/cmd_vel_republisher.py
+  scripts/cmd_vel_ai.py
   DESTINATION lib/${PROJECT_NAME}
 )
 
